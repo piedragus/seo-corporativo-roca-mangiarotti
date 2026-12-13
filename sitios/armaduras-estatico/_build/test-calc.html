@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body>
+<div id="host"></div><pre id="out"></pre>
+<script>
+// carga la calculadora real desde la home
+fetch('/').then(r=>r.text()).then(function(h){
+  var doc=new DOMParser().parseFromString(h,'text/html');
+  document.getElementById('host').appendChild(doc.getElementById('calc'));
+  var s1=document.createElement('script'); s1.src='/js/datos.js'; s1.onload=function(){
+    var s2=document.createElement('script'); s2.src='/js/main.js'; s2.onload=correr; document.body.appendChild(s2)}; document.body.appendChild(s1);
+});
+function correr(){
+  var f=document.querySelector('#calc form'), out=[];
+  function set(o){ for(var k in o){ var el=f.elements[k];
+      if(k==='forma'||k==='diam'||k==='modo'||k==='qmodo'){ f.querySelector('[name='+k+'][value="'+o[k]+'"]').checked=true; }
+      else if(k==='anclaje') el.checked=o[k]; else el.value=o[k]; }
+    f.dispatchEvent(new Event('change')); if(o.gancho){ f.elements.gancho.value=o.gancho; f.dispatchEvent(new Event('change')); }
+    var r=window.__calc.calcular(); return r; }
+  function caso(n,o){ var r=set(o); out.push(n+' => '+r.largoCm+' cm | '+r.cant+' u | '+r.kg.toFixed(2)+' kg | '+r.medidas+(r.medElem?' ['+r.medElem+']':'')+(r.detalleCant?' {'+r.detalleCant+'}':'')); return r;}
+  var base={modo:'est',qmodo:'cant',anclaje:true};
+  caso('rect 20x30 d8 135 x100', Object.assign({},base,{forma:'rect',diam:8,a:'20',b:'30',cant:'100',gancho:'135'}));
+  caso('cuad 15 d6 135 x1000', Object.assign({},base,{forma:'cuad',diam:6,a:'15',cant:'1000',gancho:'135'}));
+  caso('rect 25x60 d12 135 x40', Object.assign({},base,{forma:'rect',diam:12,a:'25',b:'60',cant:'40',gancho:'135'}));
+  caso('rect 20x30 d8 90 x100', Object.assign({},base,{forma:'rect',diam:8,a:'20',b:'30',cant:'100',gancho:'90'}));
+  caso('rect 20x30 d8 soldado', Object.assign({},base,{forma:'rect',diam:8,a:'20',b:'30',cant:'100',gancho:'soldado'}));
+  caso('col 20x20 rec2 d6 135 cuad x100', Object.assign({},base,{forma:'cuad',diam:6,modo:'col',a:'20',rec:'2',cant:'100',gancho:'135'}));
+  caso('col 20x20 por elem 300/15 x8', Object.assign({},base,{forma:'cuad',diam:6,modo:'col',a:'20',rec:'2',qmodo:'elem',largo:'300',sep:'15',elem:'8',gancho:'135'}));
+  caso('aro D30 d8 135 x10', Object.assign({},base,{forma:'aro',diam:8,modo:'est',qmodo:'cant',a:'30',cant:'10',gancho:'135'}));
+  caso('espiral D40 d8 p10 H300 x2', Object.assign({},base,{forma:'espiral',diam:8,a:'40',paso:'10',alto:'300',cant:'2',anclaje:true}));
+  caso('traba 20 d6 135-90 x50', Object.assign({},base,{forma:'traba',diam:6,a:'20',cant:'50',gancho:'135-90'}));
+  caso('coma decimal 20,5x30 d8', Object.assign({},base,{forma:'rect',diam:8,a:'20,5',b:'30',cant:'100',gancho:'135'}));
+  caso('d16 rect 30x40 135 x10', Object.assign({},base,{forma:'rect',diam:16,a:'30',b:'40',cant:'10',gancho:'135'}));
+  // pedido
+  window.open=function(u){out.push('--- WA ---\n'+decodeURIComponent(u.split('text=')[1]))};
+  set(Object.assign({},base,{forma:'rect',diam:8,a:'20',b:'30',cant:'100',gancho:'135'})); document.querySelector('[data-accion=agregar]').click();
+  set(Object.assign({},base,{forma:'cuad',diam:6,modo:'col',a:'20',rec:'2',qmodo:'elem',largo:'300',sep:'15',elem:'8',gancho:'135'})); document.querySelector('[data-accion=agregar]').click();
+  document.querySelector('.pedido li button').click(); // editar el 1
+  out.push('editando: boton='+document.querySelector('[data-accion=agregar]').textContent+' a='+f.elements.a.value);
+  f.elements.cant.value='150'; f.dispatchEvent(new Event('input')); document.querySelector('[data-accion=agregar]').click();
+  f.elements.zona.value='Morón'; document.querySelector('[data-accion=enviar]').click();
+  document.getElementById('out').textContent=out.join('\n');
+}
+</script></body></html>
