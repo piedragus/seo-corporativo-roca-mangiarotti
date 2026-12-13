@@ -622,6 +622,15 @@ cuerpo += f'''<section class="sec blanca" id="tanques-y-tolvas">
 <div class="btns">{btn_wa("Consultar mecanizado", "Hola Tek-Met, necesito presupuesto de una pieza mecanizada (torneado / fresado). Les paso el plano. Es para: ")}</div></div>
 </div>
 </section>
+<section class="sec blanca" id="mecanizado-trabajos">
+<div class="cont"><div class="sec-tit"><p class="etiqueta">Trabajos del taller</p><h2>Mecanizado en el taller</h2></div>
+<div class="galeria n5">{"".join(f'<figure class="gal{" ancha" if i == 0 else ""}">{foto(im, alt, sizes="(min-width: 900px) 25vw, 46vw")}<figcaption>{cap}</figcaption></figure>' for i, (im, alt, cap) in enumerate([
+ ("foto:eje-terminado-eslingado", "Eje de acero con brida y chavetero, colgado de eslingas sobre una zorra hidráulica", "Eje con brida y chavetero"),
+ ("foto:eje-aporte-soldadura", "Muñón de un eje con cordones de soldadura de aporte, montado en el torno", "Muñón con cordones de aporte"),
+ ("foto:eje-torneado", "Muñón de un eje ya torneado, montado en el torno", "Muñón torneado a medida"),
+ ("foto:eje-en-torno", "Eje con brida eslingado y montado en el torno, con el portaherramientas en primer plano", "Eje en el torno"),
+ ("foto:fresadora-divisor", "Fresadora con cabezal divisor y plato de divisiones montado", "Fresadora con divisor")]))}</div></div>
+</section>
 {galeria([("foto:cilindro-rolado", "Cilindro de chapa rolada de gran diámetro sobre rodillos de giro", "Cilindro de chapa rolada"),
           ("foto:tolva-con-soporte", "Tolva de chapa con fondo cónico sobre estructura de patas", "Tolva sobre soporte"),
           ("foto:pieza-chapa-plegada", "Pieza de chapa plegada y soldada con techo piramidal", "Chapa plegada y soldada"),

@@ -18,6 +18,7 @@ RECORTE = {
     "bastidores-soporte": SIN_FECHA, "pieza-soldada-negra": (0, 0, 1, .93),
     "marco-herreria": (0, .30, 1, 1),            # afuera el almanaque colgado en la puerta
     "pieza-cilindrica-chapa": (0, .36, 1, 1),    # afuera la persona
+    "fresadora-divisor": (0, 0, .78, 1),         # afuera la persona
 }
 ANCHOS = [1600, 1200, 800, 480]
 for f in DST.glob("*"): f.unlink()

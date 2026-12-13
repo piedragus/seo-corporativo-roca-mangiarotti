@@ -86,5 +86,25 @@
  "tolva-chapa": {
   "asset": "e4a573e5-3bb2-4f5d-a259-3490d6f2f0bc",
   "ref": "A120"
+ },
+ "fresadora-divisor": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
+ },
+ "eje-terminado-eslingado": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
+ },
+ "eje-en-torno": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
+ },
+ "eje-aporte-soldadura": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
+ },
+ "eje-torneado": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
  }
 }
