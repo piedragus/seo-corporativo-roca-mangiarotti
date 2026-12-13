@@ -1,0 +1,66 @@
+# ==== Tek-Met — sitio estático ====
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
+
+RewriteEngine On
+
+# www -> sin www
+RewriteCond %{HTTP_HOST} ^www\.tekmet\.com\.ar$ [NC]
+RewriteRule ^(.*)$ https://tekmet.com.ar/$1 [R=301,L]
+
+# http -> https (descomentar SOLO si el hosting no lo fuerza ya; probar que no haga bucle)
+# RewriteCond %{HTTPS} off
+# RewriteCond %{HTTP:X-Forwarded-Proto} !https
+# RewriteRule ^(.*)$ https://tekmet.com.ar/$1 [R=301,L]
+
+# La carpeta de trabajo y el LEEME no se publican
+RewriteRule ^_build(/|$) - [F,L]
+RewriteRule ^LEEME\.md$ - [F,L]
+
+# Atajos cortos que se pueden dar por teléfono o imprimir
+RewriteRule ^estructuras/?$ /estructuras-metalicas/ [R=301,L]
+RewriteRule ^recipientes/?$ /recipientes-y-piezas-industriales/ [R=301,L]
+RewriteRule ^portones/?$ /estructuras-metalicas/portones/ [R=301,L]
+RewriteRule ^escaleras/?$ /estructuras-metalicas/escaleras/ [R=301,L]
+
+# Rutas típicas de WordPress (el dominio es nuevo, pero los bots las prueban igual)
+RewriteRule ^(wp-admin|wp-login\.php|xmlrpc\.php|wp-content|wp-includes)(/.*)?$ - [G,L]
+
+# ---- Cache ----
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/x-icon "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 day"
+  ExpiresByType application/javascript "access plus 1 day"
+  ExpiresByType text/javascript "access plus 1 day"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # datos.js se edita a mano: que siempre se revalide
+  <FilesMatch "^datos\.js$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.woff2$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+  AddType image/svg+xml .svg
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/xml text/xml text/plain
+</IfModule>

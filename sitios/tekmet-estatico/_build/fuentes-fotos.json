@@ -1,0 +1,90 @@
+{
+ "vigas-reticuladas-grises-1": {
+  "asset": "35e08519-826d-4c1f-8104-580feecd4f11",
+  "ref": "A6"
+ },
+ "vigas-reticuladas-grises-2": {
+  "asset": "eec7773e-7f5e-4def-932e-c9eeb48f2f5a",
+  "ref": "A3"
+ },
+ "viga-reticulada-detalle": {
+  "asset": "bd057b19-7623-48b4-9251-b04b5ca704e9",
+  "ref": "A22"
+ },
+ "viga-reticulada-taller": {
+  "asset": "1ac4fb06-a464-4283-9eb8-d188e282438b",
+  "ref": "A37"
+ },
+ "piezas-chapa-pintadas": {
+  "asset": "2fb50b3e-cc0e-40bc-ba1d-e1f57646f29d",
+  "ref": "A169"
+ },
+ "columna-reticulada-colocada": {
+  "asset": "95a26be0-86be-4cb4-b45d-f615fee6ce7f",
+  "ref": "A182"
+ },
+ "baranda-escalera": {
+  "asset": "6d904acc-ec3c-4680-bf75-3afd00caf369",
+  "ref": "A44"
+ },
+ "baranda-plataforma": {
+  "asset": "9d95750d-3464-4c16-9299-14deb7b4fc3d",
+  "ref": "A53"
+ },
+ "escalera-estructura-planta": {
+  "asset": "e5e31498-be11-4d44-8cff-6b426804ceee",
+  "ref": "A40"
+ },
+ "escalera-guardahombre": {
+  "asset": "c8f16227-6d03-43d3-9f8e-2500c8f4b52b",
+  "ref": "B2"
+ },
+ "tanque-elevado-soporte": {
+  "asset": "4354e38e-a954-48d1-befc-268cb220689a",
+  "ref": "A57"
+ },
+ "recipiente-conico": {
+  "asset": "499c523b-0535-4005-bf59-35f7fe7f2803",
+  "ref": "A122"
+ },
+ "tolva-con-soporte": {
+  "asset": "60bfba76-cdf2-49e3-a8bd-ebcf78032a47",
+  "ref": "A123"
+ },
+ "pieza-cilindrica-chapa": {
+  "asset": "5fa6ba1e-a3bb-4f63-95f9-6391469a2406",
+  "ref": "A117"
+ },
+ "pieza-chapa-plegada": {
+  "asset": "05ff3c72-3b86-4d9c-8cf6-d63cc19615a3",
+  "ref": "A119"
+ },
+ "marco-herreria": {
+  "asset": "5d6d71b5-b327-402f-aa71-eeeeb9d1655c",
+  "ref": "A31"
+ },
+ "bastidores-soporte": {
+  "asset": "13c968a9-c240-4dfa-a0de-f8534a7ae9e1",
+  "ref": "B30"
+ },
+ "soporte-equipo": {
+  "asset": "44d6c3bc-a12c-4109-a8fd-d861e1cab921",
+  "ref": "B24"
+ },
+ "soldador-taller": {
+  "asset": "02dbbb07-55d7-46b3-8eae-3ac921f6f27c",
+  "ref": "A166"
+ },
+ "pieza-soldada-negra": {
+  "asset": "d2c8b0a3-c4fa-4156-9484-6052f9e429d5",
+  "ref": "A33"
+ },
+ "cilindro-rolado": {
+  "asset": "46ebed82-8b79-4e96-9ce2-f31844c28127",
+  "ref": "B34"
+ },
+ "tolva-chapa": {
+  "asset": "e4a573e5-3bb2-4f5d-a259-3490d6f2f0bc",
+  "ref": "A120"
+ }
+}
