@@ -14,7 +14,7 @@ window.DATOS = {
     email: "aroca@rocaingenieria.com.ar",
     direccion: "Mendoza 4053, San Justo, La Matanza, Buenos Aires",
     codigo_postal: "B1754",              // A CONFIRMAR: CPA exacto
-    horario: "",                         // A CONFIRMAR. Vacío = no se muestra ni va al schema. Ej.: "Lunes a viernes de 8 a 17"
+    horario: "Lunes a viernes de 9 a 17",
     zona: "AMBA (CABA y GBA)"
   },
 

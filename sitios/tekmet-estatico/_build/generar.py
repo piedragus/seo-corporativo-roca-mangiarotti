@@ -357,7 +357,7 @@ cuerpo = f'''<section class="hero portada">
 <p>Piezas metálicas para la obra, soldadas o abulonadas, listas para colocar.</p><span class="ver">Estructuras para obra</span></div></a>
 <a class="linea" href="/recipientes-y-piezas-industriales/">{foto("foto:tanque-elevado-soporte", "Tanque de chapa con fondo de tolva sobre estructura de soporte, en el taller", sizes="(min-width: 860px) 560px, 92vw", pos="50% 8%")}
 <div><span class="num">02</span><h3>Recipientes y piezas industriales</h3>
-<ul><li>Tanques</li><li>Tolvas</li><li>Recipientes</li><li>Chapa rolada</li><li>Herrería bajo plano</li></ul>
+<ul><li>Tanques</li><li>Tolvas</li><li>Recipientes</li><li>Chapa rolada</li><li>Herrería bajo plano</li><li>Mecanizado: torneado y fresado</li></ul>
 <p>Para plantas e industria: en acero común o inoxidable, liviano, medio o pesado.</p><span class="ver">Recipientes y piezas</span></div></a>
 </div>
 </div>
@@ -563,12 +563,12 @@ ficha(E + "soportes-para-equipos/",
 R = "/recipientes-y-piezas-industriales/"
 t = "Tanques, tolvas, recipientes y piezas de chapa a plano – GBA | Tek-Met"
 d = "Tanques, tolvas y recipientes de chapa, piezas roladas y herrería bajo plano liviana, media y pesada, en acero común o inoxidable. Taller en San Justo, La Matanza."
-FAQ_R = [("¿Hacen recipientes sometidos a presión?", "Mandanos el plano y la especificación del recipiente. Te respondemos si lo podemos fabricar y en qué condiciones, según lo que exija el proyecto."),
+FAQ_R = [("¿Hacen recipientes sometidos a presión?", "Sí, fabricamos recipientes sometidos a presión. Mandanos el plano con la presión y la temperatura de diseño y el código o la norma que pida el proyecto, y te confirmamos las condiciones de fabricación."),
          F_INOX, F_SINPLANO, F_PRECIO]
 indice_r = ('<ul class="indice" style="margin-top:22px">' + "".join(f'<li><a href="{R}#{a}">{n}</a></li>' for a, n in
-            [("tanques-y-tolvas", "Tanques y tolvas"), ("chapa-y-rolado", "Chapa y rolado"), ("herreria", "Herrería bajo plano")]) + "</ul>")
+            [("tanques-y-tolvas", "Tanques y tolvas"), ("chapa-y-rolado", "Chapa y rolado"), ("herreria", "Herrería bajo plano"), ("mecanizado", "Mecanizado")]) + "</ul>")
 cuerpo = hero("Línea 02 · Recipientes y piezas industriales", "Recipientes, tanques y piezas industriales a plano",
-    "Tanques, tolvas y recipientes de chapa, piezas roladas y herrería bajo plano para plantas e industria, en acero común o inoxidable.",
+    "Tanques, tolvas y recipientes de chapa (también a presión), piezas roladas, herrería bajo plano y mecanizado (torneado y fresado) para plantas e industria, en acero común o inoxidable.",
     "foto:recipiente-conico", ("Recipiente de chapa", "Recipiente cilíndrico de chapa con techo cónico, recién soldado en el taller"),
     miga=[(None, "Recipientes y piezas industriales")], botones=btn_wa("Mandanos el plano", M_RECIP), extra=indice_r)
 cuerpo += f'''<section class="sec blanca" id="tanques-y-tolvas">
@@ -578,7 +578,7 @@ cuerpo += f'''<section class="sec blanca" id="tanques-y-tolvas">
 <li>Tanques y recipientes de chapa, cilíndricos o prismáticos.</li>
 <li>Tolvas y fondos cónicos, con su estructura de apoyo.</li>
 <li>Bocas, conexiones, tapas y refuerzos según plano.</li>
-<li>Recipientes sometidos a presión: consultanos con el plano y la especificación.</li>
+<li>Recipientes sometidos a presión: mandanos el plano con la presión y la temperatura de diseño, y la norma que pida el proyecto.</li>
 </ul>
 <div class="btns">{btn_wa("Consultar tanques o tolvas", M_RECIP)}</div></div>
 <figure class="alta">{foto("foto:tanque-elevado-soporte", "Tanque de chapa con fondo de tolva sobre estructura de cuatro patas, en el taller")}<figcaption>Tanque con fondo de tolva sobre su estructura.</figcaption></figure>
@@ -608,6 +608,18 @@ cuerpo += f'''<section class="sec blanca" id="tanques-y-tolvas">
 <p>Si la pieza va en una línea de producción o en una máquina, mandanos también una foto de dónde va montada: ayuda a no errarle a las cotas que importan.</p>
 <div class="btns">{btn_wa("Mandanos el plano", M_RECIP)}</div></div>
 <figure class="alta">{foto("foto:pieza-soldada-negra", "Pieza de acero soldada de perfiles y planchuelas, pintada de negro")}<figcaption>Pieza soldada de perfiles y planchuelas.</figcaption></figure>
+</div>
+</section>
+<section class="sec" id="mecanizado">
+<div class="cont">
+<div><p class="etiqueta">Mecanizado</p><h2>Torneado y fresado de piezas</h2>
+<ul class="lista">
+<li>Torneado y fresado de piezas a plano.</li>
+<li>Piezas sueltas o series, según el plano.</li>
+<li>Ensambles: armamos el conjunto con piezas mecanizadas, soldadas y de chapa.</li>
+<li>Servicio solo: trabajamos con el material que nos trae el cliente.</li>
+</ul>
+<div class="btns">{btn_wa("Consultar mecanizado", "Hola Tek-Met, necesito presupuesto de una pieza mecanizada (torneado / fresado). Les paso el plano. Es para: ")}</div></div>
 </div>
 </section>
 {galeria([("foto:cilindro-rolado", "Cilindro de chapa rolada de gran diámetro sobre rodillos de giro", "Cilindro de chapa rolada"),
@@ -657,6 +669,7 @@ cuerpo += f'''<section class="sec blanca">
 <li><strong>Medidas en obra:</strong> si hay que tomar o verificar medidas en el lugar.</li>
 <li><strong>Cálculo:</strong> si la estructura tiene cálculo hecho o hay que hacerlo o verificarlo.</li>
 <li><strong>Terminación:</strong> antióxido, pintura, galvanizado o la que pida el pliego.</li>
+<li><strong>Material:</strong> ponemos el material nosotros o trabajamos con el que traés (servicio solo).</li>
 <li><strong>Montaje:</strong> si la pieza se entrega para que la coloque tu gente o hay que montarla.</li>
 </ul></div>
 <figure>{foto("foto:viga-reticulada-detalle", "Detalle de uniones soldadas en una viga reticulada pintada")}<figcaption>Uniones soldadas en una viga reticulada.</figcaption></figure>
