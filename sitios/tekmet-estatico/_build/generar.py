@@ -324,7 +324,7 @@ def pagina(ruta, titulo, desc, schemas, cuerpo, og, og_foto=None, og_txt="", noi
 
 # ---------------------------------------------------------------- FAQ comunes
 F_SINPLANO = ("¿Y si no tengo plano?", "Con un croquis a mano con las medidas y fotos del lugar alcanza para empezar. Si falta algún dato para cotizar, te lo pedimos.")
-F_GALPON = ("¿Hacen galpones completos?", "No. Galpones y naves armados en el lugar, cabreadas y cerramientos completos son obra civil y los hace otra empresa del grupo. Nosotros fabricamos las piezas y estructuras metálicas a plano: columnas, vigas, escaleras, pasarelas, portones y soportes.")
+F_GALPON = ("¿Hacen naves y galpones?", "Fabricamos la estructura metálica de naves y galpones a plano: columnas reticuladas, vigas y cabriadas, junto con escaleras, pasarelas, portones y soportes. Contanos el alcance de la obra y te decimos qué parte hacemos nosotros.")
 F_INOX = ("¿Trabajan acero inoxidable?", "Sí. Fabricamos en acero común y en acero inoxidable, con uniones soldadas o abulonadas según el plano.")
 F_ZONA = ("¿En qué zona trabajan?", f"El taller está en San Justo, La Matanza. Trabajamos para obras y plantas de {ZONA}. Si tu obra está más lejos, consultanos igual.")
 F_PRECIO = ("¿Tienen lista de precios?", "No. Cada trabajo se cotiza con el plano: depende del material, los kilos, la cantidad y la terminación. Mandanos lo que tengas y te pasamos presupuesto.")
@@ -411,10 +411,17 @@ cuerpo += f'''<section class="sec">
 <li>Acero común o acero inoxidable.</li>
 <li>Herrería liviana, media y pesada: desde una baranda hasta una columna de varios metros.</li>
 </ul>
-<p class="caja azul"><strong>Lo que no hacemos:</strong> galpones o naves completos armados en el lugar, cabreadas y cerramientos de punta a punta. Eso es obra civil y lo hace otra empresa del grupo. Si tu proyecto lleva las dos cosas, contanos y lo coordinamos.</p>
+<p class="caja azul"><strong>Naves y galpones:</strong> fabricamos la estructura metálica a plano (columnas reticuladas, vigas y cabriadas). Contanos el alcance de la obra y te decimos qué parte hacemos nosotros.</p>
 <div class="btns">{btn_wa("Mandanos el plano", M_PLANO)}</div></div>
 <figure>{foto("foto:piezas-chapa-pintadas", "Piezas de chapa plegada y soldada, pintadas, apoyadas sobre caballetes en el taller")}<figcaption>Piezas de chapa soldada y pintada, en el taller.</figcaption></figure>
 </div>
+</section>
+<section class="sec" id="naves">
+<div class="cont"><div class="sec-tit"><p class="etiqueta">Trabajos del taller</p><h2>Nave industrial: columnas reticuladas y cabriadas</h2><p>Estructura metálica de una nave fabricada en el taller para un cliente.</p></div>
+<div class="galeria n3">{"".join(f'<figure class="gal{" ancha" if i == 0 else ""}">{foto(im, alt, sizes="(min-width: 900px) 33vw, 92vw")}<figcaption>{cap}</figcaption></figure>' for i, (im, alt, cap) in enumerate([
+ ("foto:nave-interior-arco", "Interior de una nave industrial con techo en arco sobre cabriadas reticuladas, con operarios en una plataforma elevadora", "Nave con cabriadas en arco"),
+ ("foto:nave-columnas-galvanizadas", "Hilera de columnas reticuladas galvanizadas en el borde de una nave, con vigas de cierre", "Columnas reticuladas galvanizadas"),
+ ("foto:nave-columnas-escalera", "Columnas reticuladas galvanizadas y cabriadas de una nave, con un operario subido a una escalera", "Columnas y cabriadas")]))}</div></div>
 </section>
 {como_pedir("Cómo pedir una estructura metálica")}
 <section class="sec">
