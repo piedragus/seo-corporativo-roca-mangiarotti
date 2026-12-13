@@ -559,7 +559,7 @@ ficha("/mallas-especiales/",
     "Mallas de hierro", "Mallas especiales",
     "Mallas cortadas al paño y dobladas según plano, en la medida que necesites.",
     ["Cortadas a la medida del paño", "Dobladas según plano", "Hierro ADN 420 y liso"],
-    DIB_MALLA, ("Mallas especiales",), "Mallas especiales",
+    "foto:ilustrativa-mallas", ("Imagen ilustrativa", "Imagen ilustrativa de mallas de hierro dobladas apoyadas contra la pared de un taller"), "Mallas especiales",
     f'''<div><h2>Mallas de hierro a medida</h2>
 <ul class="lista">
 <li>Mallas cortadas al paño.</li>
@@ -596,7 +596,7 @@ ficha("/andamios/",
     "Andamios", "Andamios para obra",
     "Fabricamos andamios con matriz propia, para la venta. Alquiler: consultanos.",
     ["Fabricación propia, con matriz", "Venta; alquiler a consultar", "Retiro en San Justo o envío en AMBA"],
-    DIB_ANDAMIO, ("Andamios",), "Andamios",
+    "foto:ilustrativa-andamios", ("Imagen ilustrativa", "Imagen ilustrativa de un andamio de obra armado frente a una casa en construcción"), "Andamios",
     f'''<div><h2>Andamios de fabricación propia</h2>
 <p>Los andamios los fabricamos en el taller, con matriz propia, para la venta. Si buscás alquiler, consultanos.</p>
 <p>Escribinos con la cantidad y el uso que le vas a dar, y te pasamos presupuesto.</p>

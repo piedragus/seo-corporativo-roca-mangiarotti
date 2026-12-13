@@ -12,7 +12,7 @@ USAR = ["armadura-larga-taller-1", "armadura-larga-taller-2", "armadura-taller-3
         "armadura-viga-zanja-1", "armadura-viga-zanja-4", "armaduras-pared",
         "armadura-redonda-aros-taller", "columnas-reticuladas-taller-1", "columnas-reticuladas-taller-2",
         "columnas-reticuladas-taller-3", "columnas-alma-llena-y-reticuladas", "soldando-columna-reticulada",
-        "soldando-viga-reticulada"]
+        "soldando-viga-reticulada", "ilustrativa-andamios", "ilustrativa-mallas"]
 # recorte relativo x0, y0, x1, y1
 RECORTE = {"armadura-larga-taller-1": (0, 0, 1, .90), "armadura-larga-taller-2": (0, 0, 1, .90),
            "armadura-viga-zanja-1": (0, 0, 1, .91), "armadura-viga-zanja-4": (0, 0, 1, .91),
