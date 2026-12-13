@@ -463,7 +463,7 @@ cuerpo += f'''<section class="sec blanca">
 <li>Llega atado y rotulado por posición: se arma sin medir de nuevo.</li>
 </ul>
 {TEK_CAJA}</div>
-<figure>{foto("foto:armadura-viga-zanja-4", "Viga armada con estribos de hierro doblado, colocada en la zanja de obra")}</figure>
+<div><figure>{foto("foto:armadura-viga-zanja-4", "Viga armada con estribos de hierro doblado, colocada en la zanja de obra")}</figure><figure style="margin-top:14px">{foto("foto:hierro-doblado-cajon", "Cajón de madera lleno de barras de hierro aletado con dobleces y ganchos")}<figcaption>Barras dobladas listas para entrega.</figcaption></figure></div>
 </div>
 </section>
 <section class="sec blanca" id="calculadora">
@@ -586,7 +586,7 @@ ficha("/armadura-redonda/",
 </ul>
 <p>En la calculadora elegí «Aro» o «Espiral». Para la espiral se carga el diámetro, el paso y el largo de la armadura.</p>
 <div class="btns">{btn_wa("Consultar armadura redonda", "Hola Armaduras Roca, consulto por armadura redonda: ")}{BTN_ML}</div></div>
-<div>{TEK_CAJA}</div>''',
+<div><figure>{foto("foto:pilotes-en-pozo", "Tres armaduras redondas con aros y barras, colocadas en perforaciones de una zanja de obra")}<figcaption>Armaduras redondas colocadas en obra.</figcaption></figure>{TEK_CAJA}</div>''',
     "Hola Armaduras Roca, consulto por armadura redonda: ", "Fabricación de armadura redonda, aros y espirales",
     con_calc=("aro", "Calculá aros y espirales: largo y kilos"))
 

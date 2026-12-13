@@ -629,13 +629,18 @@ cuerpo += f'''<section class="sec blanca" id="tanques-y-tolvas">
  ("foto:eje-aporte-soldadura", "Muñón de un eje con cordones de soldadura de aporte, montado en el torno", "Muñón con cordones de aporte"),
  ("foto:eje-torneado", "Muñón de un eje ya torneado, montado en el torno", "Muñón torneado a medida"),
  ("foto:eje-en-torno", "Eje con brida eslingado y montado en el torno, con el portaherramientas en primer plano", "Eje en el torno"),
- ("foto:fresadora-divisor", "Fresadora con cabezal divisor y plato de divisiones montado", "Fresadora con divisor")]))}</div></div>
+ ("foto:fresadora-divisor", "Fresadora con cabezal divisor y plato de divisiones montado", "Fresadora con divisor"),
+ ("foto:bujes-torneados", "Tres piezas cilíndricas con brida, torneadas y pintadas de negro", "Piezas torneadas con brida"),
+ ("foto:calibre-pieza-torno", "Medición con compás de exteriores de una pieza montada en el torno", "Medición en el torno"),
+ ("foto:cilindro-torneado-punto", "Cilindro de acero torneado, sostenido entre plato y punto en el torno", "Pieza torneada entre puntos"),
+ ("foto:taladrado-torno", "Taladrado en el torno de una pieza cilíndrica, con viruta y refrigerante", "Taladrado en el torno")]))}</div></div>
 </section>
 {galeria([("foto:cilindro-rolado", "Cilindro de chapa rolada de gran diámetro sobre rodillos de giro", "Cilindro de chapa rolada"),
           ("foto:tolva-con-soporte", "Tolva de chapa con fondo cónico sobre estructura de patas", "Tolva sobre soporte"),
           ("foto:pieza-chapa-plegada", "Pieza de chapa plegada y soldada con techo piramidal", "Chapa plegada y soldada"),
           ("foto:tolva-chapa", "Pieza de chapa con techo a dos aguas y aberturas circulares", "Pieza de chapa a plano"),
-          ("foto:recipiente-conico", "Recipiente de chapa con techo cónico", "Recipiente de chapa")],
+          ("foto:recipiente-conico", "Recipiente de chapa con techo cónico", "Recipiente de chapa"),
+          ("foto:helices-sinfin-y-canos", "Hélices de sinfín y tramos de caño con bridas apoyados en el piso del taller", "Hélices de sinfín y caños con bridas")],
          "Recipientes y piezas que salieron del taller", clase="sec")}
 {como_pedir("Cómo pedir un recipiente o una pieza a plano")}
 <section class="sec">

@@ -106,5 +106,25 @@
  "eje-torneado": {
   "asset": "enviada-por-agustin-20261213",
   "ref": "WA"
+ },
+ "bujes-torneados": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
+ },
+ "calibre-pieza-torno": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
+ },
+ "cilindro-torneado-punto": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
+ },
+ "taladrado-torno": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
+ },
+ "helices-sinfin-y-canos": {
+  "asset": "enviada-por-agustin-20261213",
+  "ref": "WA"
  }
 }

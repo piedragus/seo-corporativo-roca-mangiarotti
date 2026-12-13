@@ -12,9 +12,9 @@ USAR = ["armadura-larga-taller-1", "armadura-larga-taller-2", "armadura-taller-3
         "armadura-viga-zanja-1", "armadura-viga-zanja-4", "armaduras-pared",
         "armadura-redonda-aros-taller", "columnas-reticuladas-taller-1", "columnas-reticuladas-taller-2",
         "columnas-reticuladas-taller-3", "columnas-alma-llena-y-reticuladas", "soldando-columna-reticulada",
-        "soldando-viga-reticulada", "ilustrativa-andamios", "ilustrativa-mallas"]
+        "soldando-viga-reticulada", "ilustrativa-andamios", "ilustrativa-mallas", "pilotes-en-pozo", "hierro-doblado-cajon"]
 # recorte relativo x0, y0, x1, y1
-RECORTE = {"armadura-larga-taller-1": (0, 0, 1, .90), "armadura-larga-taller-2": (0, 0, 1, .90),
+RECORTE = {"pilotes-en-pozo": (0, .05, 1, 1), "armadura-larga-taller-1": (0, 0, 1, .90), "armadura-larga-taller-2": (0, 0, 1, .90),
            "armadura-viga-zanja-1": (0, 0, 1, .91), "armadura-viga-zanja-4": (0, 0, 1, .91),
            "armaduras-pared": (0, .30, .78, 1.0),
            "armadura-redonda-aros-taller": (0, 0, 1, .92), "columnas-reticuladas-taller-1": (0, 0, 1, .92),
