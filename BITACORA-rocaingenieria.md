@@ -464,3 +464,6 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 - Slugs/URLs sin cambios (los nombres de archivo de imágenes siguen con "artesa"/"sinfin-transportador"). Otros posts: el único enlace con ancla vieja estaba en el hub (corregido). 26966 (rodillo de acero) dice "estaciones planas o en artesa" en texto común; no se tocó.
 - Caché WP Rocket: carpetas borradas de las 16 fichas + categoria-producto, productos, repuestos, etiqueta-producto. Verificado: 16 URLs con 200 y sin términos viejos en el texto visible ni en alt/meta.
 - Backup: `/www/rocaingenieria.com.ar/backups-roca/lexico-20261212/backup.json` (copia en `tools/ronda-20261212-lexico/`). Revertir: `wp eval-file /www/rocaingenieria.com.ar/backups-roca/lexico-20261212/revertir.php` y borrar la caché de esas URLs.
+
+## 2026-12-21 — Enlace cruzado con Caser (Chile)
+- mu-plugin `roca-chile.php`: aviso «¿Está en Chile?» con enlace a caserltda.cl en productos y categorías de granalladoras, repuestos y aspiradores (no en granalla, filtración de líquidos ni movimiento de materiales). Revertir: borrar el archivo.
