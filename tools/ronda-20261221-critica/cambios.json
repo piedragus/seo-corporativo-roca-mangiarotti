@@ -1,0 +1,464 @@
+[
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "eliminando por completo la dependencia del aire comprimido para la proyección del abrasivo, minimizando el coste operativo.",
+  "new": "sin aire comprimido para proyectar el abrasivo, lo que baja el costo operativo. El equipo solo usa un caudal chico de aire seco para las válvulas de granalla y la limpieza por pulsos del aspirador."
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "<p>No. La proyección del abrasivo la hacen turbinas centrífugas con motor eléctrico, sin compresor.</p>",
+  "new": "<p>Para granallar, no: la proyección la hacen turbinas centrífugas con motor eléctrico. Solo hace falta un caudal chico de aire seco para las válvulas neumáticas y la limpieza por pulsos del aspirador.</p>"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "excerpt",
+  "old": "elimina la necesidad de aire comprimido, reduciendo drásticamente los costos operativos y manipulacion manual",
+  "new": "no usa aire comprimido para proyectar el abrasivo, lo que reduce los costos operativos y la manipulación manual"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "yoast_desc",
+  "old": "con turbinas propias, sin aire comprimido,",
+  "new": "con turbinas propias (la proyección no usa aire comprimido),"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "asegura que la granalla alcance el 100% de la superficie expuesta, penetrando incluso en cavidades ciegas o zonas de difícil acceso.",
+  "new": "expone todas las caras de la pieza al chorro de granalla. Las cavidades profundas pueden necesitar un repaso manual con boquilla."
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": ", consolidándose como la solución definitiva para todas aquellas piezas",
+  "new": ". Es la opción indicada para las piezas"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "rigurosamente homogéneo",
+  "new": "parejo"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "Gabinete de máxima resistencia:",
+  "new": "Gabinete:"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "chapa de acero de generoso espesor",
+  "new": "chapa de acero"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "chapa anti-desgaste",
+  "new": "chapa antidesgaste"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "Automatización de vanguardia:",
+  "new": "Tablero y automatización:"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "relevos térmicos",
+  "new": "relés térmicos"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-gancho",
+  "field": "content",
+  "old": "roto-traslacion",
+  "new": "roto-traslación"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-de-cinta-rotativa-industrial-tumblast-linea-cg",
+  "field": "content",
+  "old": "prescindiendo de aire comprimido, lo que garantiza una excelente eficiencia energética por pieza tratada.",
+  "new": "que proyectan la granalla sin aire comprimido, con buena eficiencia energética por pieza tratada."
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-de-cinta-rotativa-industrial-tumblast-linea-cg",
+  "field": "content",
+  "old": "garantiza un movimiento constante del lote, eliminando zonas ciegas y la sobreexposición al impacto del abrasivo.",
+  "new": "mantiene el lote en movimiento constante, para que todas las caras queden expuestas al chorro y ninguna reciba impacto de más."
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-de-cinta-rotativa-industrial-tumblast-linea-cg",
+  "field": "title",
+  "old": "Granalladora de Cinta Rotativa Industrial (Tumblast) LINEA CG",
+  "new": "Granalladora de cinta rotativa (tumblast) línea CG"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-estructuras-metalicas",
+  "field": "excerpt",
+  "old": "garantizando perfiles de rugosidad y cobertura Sa 2.5 con bajo costo operativo.",
+  "new": "con grado de limpieza Sa 2½ y bajo costo operativo."
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-estructuras-metalicas",
+  "field": "content",
+  "old": "asegura un perfil de rugosidad uniforme (grados Sa 2.5 o Sa 3) bajo las normativas más exigentes.",
+  "new": "deja la superficie con grado de limpieza Sa 2½ (ISO 8501-1), o Sa 3 si se baja la velocidad de avance, y con el perfil de anclaje que pida el sistema de pintura, que se ajusta con el tipo y el tamaño de la granalla."
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-estructuras-metalicas",
+  "field": "yoast_desc",
+  "old": "Sa 2 a Sa 3 en una pasada, lista para pintar.",
+  "new": "grado Sa 2½ en una pasada según la velocidad de avance."
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-estructuras-metalicas",
+  "field": "content",
+  "old": "el óxido profundo y las tenaces escorias de soldadura, garantizando una adherencia perfecta para la pintura base",
+  "new": "el óxido y las salpicaduras de soldadura (la escoria se retira antes, en la preparación), y dejar la superficie lista para la pintura base"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-estructuras-metalicas",
+  "field": "content",
+  "old": "libre de contaminación y cumplir con las normas ambientales vigentes",
+  "new": "con el polvo controlado y ayudar a cumplir las normas ambientales vigentes"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-estructuras-metalicas",
+  "field": "content",
+  "old": "garantizando un entorno de trabajo seguro y libre de polución para todos los operarios de la planta.",
+  "new": "que mantiene la cámara en depresión y controla el polvo en la planta."
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-estructuras-metalicas",
+  "field": "content",
+  "old": "Protección Estructural Extrema:",
+  "new": "Protección estructural:"
+ },
+ {
+  "type": "product",
+  "slug": "granalladora-estructuras-metalicas",
+  "field": "title",
+  "old": "Granalladora para Estructuras | Roca Ingenieria",
+  "new": "Granalladora para estructuras metálicas, perfiles y chapas"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "Mantiene la concentración de polvo por debajo del límite de explosividad.",
+  "new": "El caudal de extracción se calcula para cada cuarto según su volumen y el abrasivo, para bajar la concentración de polvo en el ambiente."
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "es un ecosistema de cuatro pilares que integramos a la perfección:",
+  "new": "tiene cuatro partes que diseñamos en conjunto:"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "Visibilidad Total:",
+  "new": "Visibilidad:"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "Eliminamos el polvo en suspensión instantáneamente, permitiendo",
+  "new": "La extracción baja el polvo en suspensión, permitiendo"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "Solución completas:",
+  "new": "Solución completa:"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "Fabricamos la mayoria de las partes y Entregamos",
+  "new": "Fabricamos la mayoría de las partes y entregamos"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "calculamos los renovaciones",
+  "new": "calculamos las renovaciones"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "bajo peticion del cliente",
+  "new": "a pedido del cliente"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "Aspiración Garantizada:",
+  "new": "Aspiración dimensionada:"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "De esta forma garantizamos el ambiente",
+  "new": "Así cuidamos el ambiente"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "content",
+  "old": "Ecosistema: </strong>",
+  "new": "Complementos: </strong>"
+ },
+ {
+  "type": "product",
+  "slug": "cuartos-de-granallado-y-arenado",
+  "field": "title",
+  "old": "Cuartos de Granallado y Arenado Industrial",
+  "new": "Cuartos de granallado y arenado industrial"
+ },
+ {
+  "type": "product",
+  "slug": "caja-de-control-de-turbina-de-granallado",
+  "field": "content",
+  "old": "<li>Dentro del mantenimiento preventivo, junto con la rueda.</li>",
+  "new": "<li>Dentro del mantenimiento preventivo, junto con el rotor.</li>"
+ },
+ {
+  "type": "product",
+  "slug": "caja-de-control-de-turbina-de-granallado",
+  "field": "content",
+  "old": "<h3>¿Conviene cambiarla junto con la rueda?</h3>\n<p>Sí, para que el desgaste sea parejo y la proyección no se desalinee.</p>",
+  "new": "<h3>¿Conviene cambiarla junto con el rotor?</h3>\n<p>Sí: el rotor gira dentro de la caja, y si una pieza está gastada y la otra nueva, el chorro se corre. La rueda se revisa en la misma parada y se cambia según su desgaste.</p>"
+ },
+ {
+  "type": "product",
+  "slug": "rotor-de-turbina-de-granallado",
+  "field": "content",
+  "old": "Dentro del mantenimiento preventivo, junto con la rueda y la caja de control.",
+  "new": "Dentro del mantenimiento preventivo, junto con la caja de control; la rueda se revisa en la misma parada."
+ },
+ {
+  "type": "product",
+  "slug": "gatillo-de-accion-neumatica-dead-men",
+  "field": "content",
+  "old": "gatillo de accion neumatica (dead men)",
+  "new": "gatillo de acción neumática (dead man)"
+ },
+ {
+  "type": "product",
+  "slug": "gatillo-de-accion-neumatica-dead-men",
+  "field": "content",
+  "old": "piston neumático",
+  "new": "pistón neumático"
+ },
+ {
+  "type": "product",
+  "slug": "gatillo-de-accion-neumatica-dead-men",
+  "field": "content",
+  "old": "Consúltanos para mayor información!",
+  "new": "Consultanos por WhatsApp."
+ },
+ {
+  "type": "product",
+  "slug": "gatillo-de-accion-neumatica-dead-men",
+  "field": "title",
+  "old": "Gatillo Dead man para granallado",
+  "new": "Gatillo hombre muerto (dead man) para granallado"
+ },
+ {
+  "type": "product",
+  "slug": "acople-de-boquilla",
+  "field": "content",
+  "old": "Consúltanos para mayor información!",
+  "new": "Consultanos por WhatsApp."
+ },
+ {
+  "type": "product",
+  "slug": "guantes-para-granallado-latex",
+  "field": "content",
+  "old": "¡Consúltanos para mayor información!.",
+  "new": "Consultanos por WhatsApp."
+ },
+ {
+  "type": "product",
+  "slug": "tambor-rotativo",
+  "field": "content",
+  "old": "rebarbas",
+  "new": "rebabas"
+ },
+ {
+  "type": "product",
+  "slug": "granalla-acero-esferica-shot-peening",
+  "field": "content",
+  "old": "eliminación de rebarbas",
+  "new": "eliminación de rebabas"
+ },
+ {
+  "type": "product",
+  "slug": "protector-de-tapa-curvo",
+  "field": "content",
+  "old": "Esta fabricada en fundicion anti abrasiva lo que la hace duradera y resistente.\r\nContamos con diferentes medidas para adaptar a cualquier turbina.",
+  "new": "Está fabricado en fundición antiabrasiva. Tenemos distintas medidas y se adapta a turbinas de otras marcas: mandanos foto y medidas para confirmarlo."
+ },
+ {
+  "type": "product",
+  "slug": "protector-de-tapa-curvo",
+  "field": "content",
+  "old": "No dudes en consultar !",
+  "new": "Consultanos por WhatsApp."
+ },
+ {
+  "type": "product",
+  "slug": "rueda-de-turbina",
+  "field": "content",
+  "old": "Las ruedas de turbina son las encargadas principales de impulsar el abrasivo a través de la turbina de granallado.\r\nEstan hechas en fundicion anti abrasiva, lo que le da una mayor resistencia y durabilidad.\r\n\r\nHay diferentes tipos de rueda de turbina:\r\nCambia espesor, direccion de las paletas, y cantidad de las mismas.\r\n\r\nNo solo son funcionales en nuestras maquinas sino que son adaptables a granalladoras de otras marcas.\r\n\r\nNo dudes en consultar!",
+  "new": "La rueda de turbina es la pieza que proyecta la granalla: la recibe de la caja de control y la lanza con sus paletas contra la pieza. Está fabricada en fundición antiabrasiva.\r\n\r\nHay distintos tipos de rueda: cambian el espesor, la dirección de las paletas y la cantidad de paletas. Las fabricamos para turbinas Roca y se adaptan a granalladoras de otras marcas.\r\n\r\nPara cotizarla, mandanos por WhatsApp la marca y el modelo de la máquina o de la turbina, una foto de la rueda usada con una medida de referencia, el sentido de giro y la cantidad de paletas."
+ },
+ {
+  "type": "product",
+  "slug": "aspiradores-de-polvo-con-cartuchos-verticales",
+  "field": "excerpt",
+  "old": "un sistema de recambio frontal ultra rápido.",
+  "new": "un sistema de recambio frontal rápido."
+ },
+ {
+  "type": "product",
+  "slug": "aspiradores-de-polvo-con-cartuchos-verticales",
+  "field": "content",
+  "old": "Mantenimiento Ultra Rápido (Quick-Change)",
+  "new": "Mantenimiento rápido"
+ },
+ {
+  "type": "product",
+  "slug": "aspiradores-de-polvo-con-cartuchos-verticales",
+  "field": "content",
+  "old": "Sabemos que el tiempo de parada es dinero. ",
+  "new": ""
+ },
+ {
+  "type": "product",
+  "slug": "aspiradores-de-polvo-con-cartuchos-verticales",
+  "field": "content",
+  "old": "capacidad de trabajo excepcional",
+  "new": "buena capacidad de trabajo"
+ },
+ {
+  "type": "product",
+  "slug": "filtro-multibolsa",
+  "field": "content",
+  "old": "son la solución definitiva para la pre-filtración y pos-filtracion",
+  "new": "se usan para la prefiltración y la posfiltración"
+ },
+ {
+  "type": "product",
+  "slug": "filtro-multibolsa",
+  "field": "content",
+  "old": "durabilidad excepcional",
+  "new": "buena durabilidad"
+ },
+ {
+  "type": "product_cat",
+  "slug": "granalladoras",
+  "field": "content",
+  "old": "asistencia técnica directa de fábrica, sin intermediarios.",
+  "new": "asistencia técnica directa de fábrica en Argentina y, en Chile y México, por nuestros distribuidores."
+ },
+ {
+  "type": "page",
+  "slug": "equipos-metalurgica-industrial",
+  "field": "content",
+  "old": "herreria a medida",
+  "new": "herrería a medida"
+ },
+ {
+  "type": "page",
+  "slug": "equipos-metalurgica-industrial",
+  "field": "content",
+  "old": "todo nuestros procesos",
+  "new": "todos nuestros procesos"
+ },
+ {
+  "type": "page",
+  "slug": "equipos-metalurgica-industrial",
+  "field": "content",
+  "old": "<h3>Aspiracion</h3>",
+  "new": "<h3>Aspiración</h3>"
+ },
+ {
+  "type": "page",
+  "slug": "equipos-metalurgica-industrial",
+  "field": "content",
+  "old": "Equipos y Metalurgica a medida",
+  "new": "Equipos y metalúrgica a medida"
+ },
+ {
+  "type": "page",
+  "slug": "equipos-metalurgica-industrial",
+  "field": "content",
+  "old": "<p>Télefono</p>",
+  "new": "<p>Teléfono</p>"
+ },
+ {
+  "type": "page",
+  "slug": "nosotros",
+  "field": "content",
+  "old": "<p>Télefono</p>",
+  "new": "<p>Teléfono</p>"
+ },
+ {
+  "type": "page",
+  "slug": "repuestos",
+  "field": "content",
+  "old": "<p>Télefono</p>",
+  "new": "<p>Teléfono</p>"
+ },
+ {
+  "type": "page",
+  "slug": "mantenimiento-industrial-integral",
+  "field": "content",
+  "old": "<p>Télefono</p>",
+  "new": "<p>Teléfono</p>"
+ },
+ {
+  "type": "page",
+  "slug": "mantenimiento-industrial-integral",
+  "field": "content",
+  "old": "mantener los costes",
+  "new": "mantener los costos"
+ }
+]

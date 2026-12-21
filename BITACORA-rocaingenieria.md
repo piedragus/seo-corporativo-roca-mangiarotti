@@ -467,3 +467,8 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 
 ## 2026-12-21 — Enlace cruzado con Caser (Chile)
 - mu-plugin `roca-chile.php`: aviso «¿Está en Chile?» con enlace a caserltda.cl en productos y categorías de granalladoras, repuestos y aspiradores (no en granalla, filtración de líquidos ni movimiento de materiales). Revertir: borrar el archivo.
+
+## 2026-12-21 — Correcciones de la crítica (ROCA SOFT + Gemini)
+- 66 reemplazos exactos en fichas, categoría granalladoras y páginas (tools/ronda-20261221-critica/cambios.json). Respaldo previo de todo el contenido: servidor backups-roca/20261221/contenido.json.
+- mu-plugin roca-shortcode-filtro.php: oculta el shortcode [searchandfilter] (plugin inactivo).
+- Caché WP Rocket purgada.
