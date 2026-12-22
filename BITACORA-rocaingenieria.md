@@ -488,3 +488,6 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 - Reversión: `backups-roca/20261222/` (contenido.json, new2/c.json, h.json, ph/revertir.json, mu-plugins).
 - Precio de granalla: USD 1,35/kg + IVA aclarado como «para pedidos minoristas» en 26873, 25760, 26714 (texto y meta description) y llms.txt; la guía ya no dice «Desde». Antes en `backups-roca/20261222/minorista-antes.json` y `llms.txt.antes`.
 - ISO 9001: certificado vencido el 12/02/2026 (confirmado por Agustín). La web ya no dice «certificación» ni «certificada»; por pedido suyo dice «procesos según ISO 9001» (1610, 26051, meta de 25797, adjunto 26827). Antes en `backups-roca/20261222/iso-antes.json`. No volver a escribir que está certificada sin un certificado vigente.
+
+## 2026-12-22 — Precio de la goma de 6 mm
+- Producto 26895: «USD 50/m² + IVA. Otros espesores, consultanos por WhatsApp» en resumen, texto y metadesc (OK de Agustín; igual que en la ficha de Google). Respaldo: `backups-roca/20261222/goma-antes.json`. Verificado en vivo.
