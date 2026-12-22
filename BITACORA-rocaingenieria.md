@@ -491,3 +491,6 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 
 ## 2026-12-22 — Precio de la goma de 6 mm
 - Producto 26895: «USD 50/m² + IVA. Otros espesores, consultanos por WhatsApp» en resumen, texto y metadesc (OK de Agustín; igual que en la ficha de Google). Respaldo: `backups-roca/20261222/goma-antes.json`. Verificado en vivo.
+
+## 2026-12-22 — Imagen rota en /repuestos/
+- Página 1620: se quitó `2023/01/Trazado-1089.png` (no existe en el servidor) de los dos bloques «Repuestos fundidos/mecanizados» y «Abrasivos» (OK de Agustín). Respaldo: `backups-roca/20261222/repuestos-1620-antes.txt`. Verificado: 200 y sin referencias a la imagen.
