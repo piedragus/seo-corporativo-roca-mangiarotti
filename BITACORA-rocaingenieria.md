@@ -487,3 +487,4 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 - Logo viejo: revisadas a la vista las 160 fotos de productos publicados; estaba en 5 (26088, 26093, 26094, 26784, 26785), reemplazadas por 27069 a 27073. Las originales siguen en la biblioteca.
 - Reversión: `backups-roca/20261222/` (contenido.json, new2/c.json, h.json, ph/revertir.json, mu-plugins).
 - Precio de granalla: USD 1,35/kg + IVA aclarado como «para pedidos minoristas» en 26873, 25760, 26714 (texto y meta description) y llms.txt; la guía ya no dice «Desde». Antes en `backups-roca/20261222/minorista-antes.json` y `llms.txt.antes`.
+- ISO 9001: certificado vencido el 12/02/2026 (confirmado por Agustín). La web ya no dice «certificación» ni «certificada»; por pedido suyo dice «procesos según ISO 9001» (1610, 26051, meta de 25797, adjunto 26827). Antes en `backups-roca/20261222/iso-antes.json`. No volver a escribir que está certificada sin un certificado vigente.
