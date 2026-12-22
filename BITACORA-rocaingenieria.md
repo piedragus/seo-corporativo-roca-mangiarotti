@@ -480,3 +480,9 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 - Respaldo: `backups-roca/20261222/` (contenido.json y mu-plugins). Revertir: volver a poner `roca-cta.php` de ahí, borrar los dos nuevos y vaciar la caché.
 - Verificado: las páginas revisadas dan 200, sin el 2003 y con tel:.
 - Pendiente: textos de los puntos 1, 2, 4, 5, 6 y 7, a la espera del OK de Agustín.
+
+## 2026-12-22 — Segunda tanda (textos aprobados por Agustín)
+- Aviso a la guía de granalla en 25760 y 26714; enlace genérico de 26552 a la guía; título Yoast de 25760. H1 e intro de la home (1599), fondo del hero al 100 % y título a 50/30 px. H1 y botón Llamar en /presupuesto/ (25794). Sección de precio en cintas (26546). Enlace a la categoría en 26782. Título y descripción de 26471. `roca-h1-2.php` reemplaza a `roca-h1.php` (H1 «Granalladoras industriales»).
+- Tambor 2573: de sin stock a onbackorder. Mendoza 4053 queda en la portada.
+- Logo viejo: revisadas a la vista las 160 fotos de productos publicados; estaba en 5 (26088, 26093, 26094, 26784, 26785), reemplazadas por 27069 a 27073. Las originales siguen en la biblioteca.
+- Reversión: `backups-roca/20261222/` (contenido.json, new2/c.json, h.json, ph/revertir.json, mu-plugins).

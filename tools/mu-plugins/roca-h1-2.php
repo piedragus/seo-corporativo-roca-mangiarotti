@@ -74,7 +74,7 @@ function roca_h1_unico( $html, $nombre ) {
 			if ( preg_match( $re, $html, $m, PREG_OFFSET_CAPTURE, $ini ) ) {
 				$texto = $m[2][0];
 				if ( '' !== $nombre ) {
-					$texto = 'Nuestros productos: <strong>' . esc_html( $nombre ) . '</strong>';
+					$texto = 'Granalladoras' === $nombre ? '<strong>Granalladoras industriales</strong>' : 'Nuestros productos: <strong>' . esc_html( $nombre ) . '</strong>';
 				}
 				$h1   = $m[1][0] . '<h1 class="roca-h1" style="font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-align:inherit;margin:0;padding:0">' . $texto . '</h1>';
 				$html = substr( $html, 0, $m[0][1] ) . $h1 . substr( $html, $m[0][1] + strlen( $m[0][0] ) );
