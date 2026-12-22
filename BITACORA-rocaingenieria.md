@@ -472,3 +472,11 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 - 66 reemplazos exactos en fichas, categoría granalladoras y páginas (tools/ronda-20261221-critica/cambios.json). Respaldo previo de todo el contenido: servidor backups-roca/20261221/contenido.json.
 - mu-plugin roca-shortcode-filtro.php: oculta el shortcode [searchandfilter] (plugin inactivo).
 - Caché WP Rocket purgada.
+
+## 2026-12-22 — Revisión del 21/12: primera tanda (aprobada por Agustín)
+- WhatsApp +54 11 2539-2003: Agustín no lo reconoció. Se borró la clave `telephone` de `_joinchat` en 26563, 26615 y 26619; ahora usan el número general.
+- Botón "Llamar" en fichas y categorías, visible solo en celular y tablet (`roca-cta-2.php`, reemplaza a `roca-cta.php`), y teléfono tocable en home y Nosotros (`roca-llamar.php`).
+- OJO: el hosting no toma mu-plugins editados con el mismo nombre; hay que renombrar el archivo.
+- Respaldo: `backups-roca/20261222/` (contenido.json y mu-plugins). Revertir: volver a poner `roca-cta.php` de ahí, borrar los dos nuevos y vaciar la caché.
+- Verificado: las páginas revisadas dan 200, sin el 2003 y con tel:.
+- Pendiente: textos de los puntos 1, 2, 4, 5, 6 y 7, a la espera del OK de Agustín.
