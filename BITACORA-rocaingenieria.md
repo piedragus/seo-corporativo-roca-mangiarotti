@@ -486,3 +486,4 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 - Tambor 2573: de sin stock a onbackorder. Mendoza 4053 queda en la portada.
 - Logo viejo: revisadas a la vista las 160 fotos de productos publicados; estaba en 5 (26088, 26093, 26094, 26784, 26785), reemplazadas por 27069 a 27073. Las originales siguen en la biblioteca.
 - Reversión: `backups-roca/20261222/` (contenido.json, new2/c.json, h.json, ph/revertir.json, mu-plugins).
+- Precio de granalla: USD 1,35/kg + IVA aclarado como «para pedidos minoristas» en 26873, 25760, 26714 (texto y meta description) y llms.txt; la guía ya no dice «Desde». Antes en `backups-roca/20261222/minorista-antes.json` y `llms.txt.antes`.
