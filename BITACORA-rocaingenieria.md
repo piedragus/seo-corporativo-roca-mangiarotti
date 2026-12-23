@@ -504,3 +504,7 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 - **Matafuegos (CIL 07-20): publicada el 23/12 (27101)** con el render de Gemini aprobado por Agustín; sumada a la tabla de la categoría y a llms.txt, y enlazada desde GNC y garrafas.
 - **Reparación:** la descripción de la categoría Granalladoras (term 66) había perdido tabla, títulos y listas el 21/12, porque `ronda-20261221-critica/aplicar.php` usó `wp_update_term`, que filtra el HTML. Restaurada desde `hub.json` con la corrección del 21/12 y las filas nuevas. **Las descripciones de categoría se escriben siempre con `$wpdb`, nunca con `wp_update_term`.**
 - Respaldos en `backups-roca/20261222/`: `cat66-antes-granalladoras.html`, `26990-antes.json`, `llms-antes-granalladoras.txt`. Revertir: pasar las fichas a borrador y restaurar esos archivos.
+
+## 23/12/2026 — Logo viejo e Instagram
+- Cinco fotos de granalladoras (TRI, cilindros 1, 2 y 4, tubos 2) sin estrella GR ni chapa GRANALLADORAS ROCA; mismas URL. Originales en `tools/ronda-20261222-granalladoras/fotos-originales/` y en el server `backups-roca/20261223-logo/`.
+- Instagram del pie y sameAs: @rocaa_ingenieria (roto) → @rocaingenieriaoficial.
