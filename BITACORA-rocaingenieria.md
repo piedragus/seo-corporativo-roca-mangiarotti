@@ -501,6 +501,6 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 
 ## 2026-12-22 (noche) — Cinco granalladoras nuevas y tabla de tipos reparada (OK de Agustín)
 - Publicadas: 26990 tubos y caños, 27079 GNC y garrafas, 27085 chapas en vertical SM V, 27090 canasto TRI SPI/CG, 27095 cinta continua BELT. Datos de las cotizaciones tipo; fotos sin clientes. Generador, textos y fotos: `tools/ronda-20261222-granalladoras/` (`armar.py`, `desplegar.py`).
-- **Matafuegos (CIL 07-20): sin publicar.** Espera el render mejorado que Agustín le pidió a NOTEBOOK. Al publicarla: agregarla a la tabla de la categoría y a llms.txt, y volver a enlazarla desde la FAQ de GNC.
+- **Matafuegos (CIL 07-20): publicada el 23/12 (27101)** con el render de Gemini aprobado por Agustín; sumada a la tabla de la categoría y a llms.txt, y enlazada desde GNC y garrafas.
 - **Reparación:** la descripción de la categoría Granalladoras (term 66) había perdido tabla, títulos y listas el 21/12, porque `ronda-20261221-critica/aplicar.php` usó `wp_update_term`, que filtra el HTML. Restaurada desde `hub.json` con la corrección del 21/12 y las filas nuevas. **Las descripciones de categoría se escriben siempre con `$wpdb`, nunca con `wp_update_term`.**
 - Respaldos en `backups-roca/20261222/`: `cat66-antes-granalladoras.html`, `26990-antes.json`, `llms-antes-granalladoras.txt`. Revertir: pasar las fichas a borrador y restaurar esos archivos.

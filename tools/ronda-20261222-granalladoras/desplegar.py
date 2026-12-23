@@ -1,15 +1,14 @@
-# Publica las fichas listas (todas menos matafuegos) y repara/actualiza la categoría 66. Uso: LM_SSH_PASS=… python desplegar.py
+# Publica las seis fichas y repara/actualiza la categoría 66. Uso: LM_SSH_PASS=… python desplegar.py
 import json,os,io,tarfile,re,sys,paramiko
 from PIL import Image,ImageOps
 B='https://rocaingenieria.com.ar/producto/'
-P=[p for p in json.load(open('paginas.json')) if p['slug']!='granalladora-de-matafuegos']
-KW={'granalladora-de-tubos':'granalladora de tubos','granalladora-cilindros-gnc-garrafas':'granalladora de garrafas','granalladora-de-chapas-vertical':'granalladora de chapas','granalladora-de-canasto-tri':'granalladora de llantas','granalladora-de-cinta-continua-belt':'granalladora de cinta continua'}
+P=json.load(open('paginas.json'))
+KW={'granalladora-de-matafuegos':'granalladora de matafuegos','granalladora-de-tubos':'granalladora de tubos','granalladora-cilindros-gnc-garrafas':'granalladora de garrafas','granalladora-de-chapas-vertical':'granalladora de chapas','granalladora-de-canasto-tri':'granalladora de llantas','granalladora-de-cinta-continua-belt':'granalladora de cinta continua'}
 t=io.BytesIO();T=tarfile.open(fileobj=t,mode='w:gz')
 def add(n,b): i=tarfile.TarInfo(n);i.size=len(b);T.addfile(i,io.BytesIO(b))
 for p in P:
-    p['kw']=KW[p['slug']];p['html']=re.sub(r'<a href="[^"]*granalladora-de-matafuegos/">(.*?)</a>',r'\1',p['html']).replace(': mirá la granalladora de matafuegos.','. Escribinos con las medidas.')
+    p['kw']=KW[p['slug']]
     p['html']=p['html'].replace('<table>','<div style="overflow-x:auto"><table>').replace('</table>','</table></div>')
-    assert 'matafuegos/' not in p['html']
     for f,_ in p['archivos']: add(os.path.basename(f),open(f,'rb').read())
     m=ImageOps.fit(Image.open(p['archivos'][0][0]).convert('RGB'),(1200,630));b=io.BytesIO();m.save(b,'JPEG',quality=84);add(p['slug']+'-og.jpg',b.getvalue())
 h=json.load(open('../ronda-20261207/hub.json'))['html']
@@ -21,7 +20,7 @@ fila=lambda s,x,q,p,i:f'<tr><td>{L(s,x)}</td><td>{q}</td><td>{p}</td><td>{i}</td
 r('asistencia técnica directa de fábrica, sin intermediarios.','asistencia técnica directa de fábrica en Argentina y, en Chile y México, por nuestros distribuidores.')
 r('<tr><td>Tubos y caños</td>',fila('granalladora-de-chapas-vertical','Chapas en vertical, línea SM V','Chapas de acero que pasan paradas, las dos caras en una pasada','Continua','Turbina')+f'<tr><td>{L("granalladora-de-tubos","Tubos y caños, línea PIPE")}</td>')
 i=h.index('<tr><td><a href="'+B+'cuartos-de-granallado-y-arenado/">')
-h=h[:i]+fila('granalladora-cilindros-gnc-garrafas','Cilindros de GNC y garrafas, línea CIL','Cilindros y garrafas de 200 a 400 mm de diámetro','Por lotes o continua','Turbina')+fila('granalladora-de-cinta-continua-belt','Cinta continua, línea BELT','Piezas planas apoyadas: pastillas de freno, placas, losetas','Continua','Turbina')+fila('granalladora-de-canasto-tri','Canasto rotativo, líneas TRI SPI y TRI CG','Llantas y piezas sueltas de hasta 600 mm, con menor inversión','Por lotes','Turbina')+h[i:]
+h=h[:i]+fila('granalladora-cilindros-gnc-garrafas','Cilindros de GNC y garrafas, línea CIL','Cilindros y garrafas de 200 a 400 mm de diámetro','Por lotes o continua','Turbina')+fila('granalladora-de-matafuegos','Matafuegos, línea CIL 07-20','Matafuegos y envases de 70 a 200 mm de diámetro','Continua','Turbina')+fila('granalladora-de-cinta-continua-belt','Cinta continua, línea BELT','Piezas planas apoyadas: pastillas de freno, placas, losetas','Continua','Turbina')+fila('granalladora-de-canasto-tri','Canasto rotativo, líneas TRI SPI y TRI CG','Llantas y piezas sueltas de hasta 600 mm, con menor inversión','Por lotes','Turbina')+h[i:]
 r('Los caños, en una máquina para tubos.',f'Los caños, en una {L("granalladora-de-tubos","máquina para tubos")}.')
 r('Nuestros equipos llevan elevador de cangilones','Salvo la línea TRI, nuestros equipos llevan elevador de cangilones')
 add('pub.json',json.dumps(dict(P=P,cat=h),ensure_ascii=False).encode())
@@ -39,7 +38,7 @@ foreach($j['P'] as $c){ $e=get_page_by_path($c['slug'],OBJECT,'product'); $p=$e?
  foreach(['title'=>$c['yt'],'metadesc'=>$c['ym'],'focuskw'=>$c['kw'],'primary_product_cat'=>66,'opengraph-image'=>$ou,'opengraph-image-id'=>$og,'twitter-image'=>$ou,'twitter-image-id'=>$og] as $k=>$v) update_post_meta($id,'_yoast_wpseo_'.$k,$v);
  $p->set_status('publish'); $p->save(); $urls[]=get_permalink($id); echo $id,' ',get_post_status($id),' ',get_permalink($id),' fotos ',count($im),' tablas ',substr_count(get_post_field('post_content',$id),'<table'),"\n"; }
 $wpdb->update($wpdb->term_taxonomy,['description'=>$j['cat']],['term_taxonomy_id'=>$tt->term_taxonomy_id]); clean_term_cache(66,'product_cat'); echo 'cat66 tablas ',substr_count(term_description(66),'<table'),"\n";
-$l=file_get_contents(ABSPATH.'llms.txt'); if(strpos($l,'granalladora-de-canasto-tri')===false){ $x=''; foreach($j['P'] as $c) $x.='- ['.$c['t'].'](https://rocaingenieria.com.ar/producto/'.$c['slug'].'/): '.$c['corta']."\n"; $m='- [Granalladora de tambor rotativo]'; if(strpos($l,$m)!==false) file_put_contents(ABSPATH.'llms.txt',str_replace($m,$x.$m,$l)); echo "llms ok\n"; }
+$l=file_get_contents(ABSPATH.'llms.txt'); if(strpos($l,'granalladora-de-matafuegos')===false){ $x=''; foreach($j['P'] as $c) if(strpos($l,$c['slug'])===false) $x.='- ['.$c['t'].'](https://rocaingenieria.com.ar/producto/'.$c['slug'].'/): '.$c['corta']."\n"; $m='- [Granalladora de tambor rotativo]'; if(strpos($l,$m)!==false) file_put_contents(ABSPATH.'llms.txt',str_replace($m,$x.$m,$l)); echo "llms ok\n"; }
 if(function_exists('rocket_clean_files')) rocket_clean_files($urls); echo "fin\n";
 '''.encode())
 T.close()
