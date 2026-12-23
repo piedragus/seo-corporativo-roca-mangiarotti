@@ -494,3 +494,7 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 
 ## 2026-12-22 — Imagen rota en /repuestos/
 - Página 1620: se quitó `2023/01/Trazado-1089.png` (no existe en el servidor) de los dos bloques «Repuestos fundidos/mecanizados» y «Abrasivos» (OK de Agustín). Respaldo: `backups-roca/20261222/repuestos-1620-antes.txt`. Verificado: 200 y sin referencias a la imagen.
+
+## 2026-12-22 (noche) — H1 de cintas transportadoras
+- Producto 26546: título (H1) «Cintas transportadoras» → «Cintas transportadoras industriales», aprobado por Agustín. URL y título de Yoast sin cambios. Respaldo: `backups-roca/20261222/cintas-h1-antes.json`. Revertir: `wp post update 26546 --post_title="Cintas transportadoras"`.
+- Motivo: desde el 7/12 «cinta transportadora industrial» pasó de posición 5,2 a 7,2 y «cintas transportadoras industriales» de 6,2 a 8,6. **No tocar la página hasta el 20/01/2027** y comparar.
