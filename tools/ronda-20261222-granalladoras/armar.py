@@ -34,7 +34,7 @@ PG.append(dict(slug='granalladora-cilindros-gnc-garrafas',t='Granalladora de cil
 {faq(('¿Sirve la misma máquina para GNC y garrafas?','Sí, si el diámetro está entre 200 y 400 mm y el largo entra en el modelo elegido.'),('¿Cuánto tarda un cilindro?','En el equipo por lotes, de 3 a 6 minutos con pintura líquida. Con más espesor de pintura tarda más.'),('¿Por qué hay que separar los cilindros en la máquina continua?','Para que la granalla llegue a las cabezas y a las bases. La separación recomendada es de 200 a 250 mm.'),('¿También granallan matafuegos?',f'Sí, con un modelo para diámetros más chicos: mirá la {A("granalladora-de-matafuegos","granalladora de matafuegos")}.'))}'''))
 PG.append(dict(slug='granalladora-de-matafuegos',t='Granalladora de matafuegos',yt='Granalladora de matafuegos (extintores) | Roca Ingeniería',ym='Granalladora continua para matafuegos y extintores de 70 a 200 mm de diámetro: 40 a 60 piezas por hora, terminación Sa 2½. Cotizá con el fabricante.',
  corta='Granalladora continua para sacar pintura y óxido de matafuegos de 70 a 200 mm de diámetro.',
- fotos=[('gnc/27','Granalladora continua de rolos inclinados para envases cilíndricos'),('gnc/28','Puertas de inspección y tablero de la granalladora'),('gnc/32','Rolos con camisas de fundición dentro de la cabina')],
+ fotos=[('@fotos/_render-cil-0720','Render de la granalladora de matafuegos modelo CIL 07-20 con tres matafuegos al lado'),('gnc/32','Rolos con camisas de fundición dentro de la cabina de una granalladora de cilindros')],
  html=f'''<p>Roca Ingeniería fabrica <strong>granalladoras para matafuegos</strong> (extintores). Sacan la pintura y el óxido del envase y lo dejan en Sa 2½, listo para volver a pintar. Sirven para talleres de recarga y para fabricantes.</p>
 <h2>Cómo trabaja</h2><p>El operario apoya los envases en la entrada. Dos rolos inclinados los hacen <strong>girar y avanzar</strong> hasta la cabina, donde la turbina granalla toda la superficie. Salen por el otro extremo, sin parar la máquina para cargar o descargar.</p>
 <h2>Datos del modelo CIL 07-20</h2>{tabla(['Dato','Valor'],[['Diámetro del envase','70 a 200 mm'],['Producción de referencia','40 a 60 piezas de 700 mm por hora'],['Turbina','1 turbina T2 de 7,5 HP'],['Terminación','Sa 2½'],['Trabajo','Continuo, con rolos inclinados']])}
@@ -83,7 +83,7 @@ o=f'<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" c
 for p in PG:
     im='';p['archivos']=[]
     for n,(f,alt) in enumerate(p['fotos'],1):
-        m=ImageOps.exif_transpose(Image.open(f'{SRC}/{f}.jpg')).convert('RGB');w,h=m.size
+        m=ImageOps.exif_transpose(Image.open(f[1:]+'.jpg' if f[0]=='@' else f'{SRC}/{f}.jpg')).convert('RGB');w,h=m.size
         if f in CROP: a=CROP[f];m=m.crop((int(a[0]*w),int(a[1]*h),int(a[2]*w),int(a[3]*h)))
         m.thumbnail((1600,1600));fn=f'fotos/{p["slug"]}-{n}.webp';m.save(fn,quality=82);p['archivos'].append([fn,alt])
         q=m.copy();q.thumbnail((900,900));q.save('/tmp/claude-1000/s/630592559144/scratchpad/q.jpg',quality=75)
