@@ -508,3 +508,9 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 ## 23/12/2026 — Logo viejo e Instagram
 - Cinco fotos de granalladoras (TRI, cilindros 1, 2 y 4, tubos 2) sin estrella GR ni chapa GRANALLADORAS ROCA; mismas URL. Originales en `tools/ronda-20261222-granalladoras/fotos-originales/` y en el server `backups-roca/20261223-logo/`.
 - Instagram del pie y sameAs: @rocaa_ingenieria (roto) → @rocaingenieriaoficial.
+
+## 2026-12-24 — Precio y WhatsApp arriba, medición de contactos, snippet de la esférica (OK de Agustín)
+- mu-plugin `roca-cta-top.php`: precio (granalla) y botón arriba en fichas de granalla y equipos; flotante en celular (ahí oculta Joinchat). Excluye cintas (26546) y repuestos.
+- mu-plugin `roca-track-2.php` reemplaza a `roca-track.php`: whatsapp_click (AR), whatsapp_chile_click, phone_click, email_click, generate_lead.
+- Yoast título y meta de 25760; guía 26873 sin «transportes incluidos».
+- Respaldo y reversión: server `backups-roca/20261224-mejoras/` (REVERTIR.txt).
