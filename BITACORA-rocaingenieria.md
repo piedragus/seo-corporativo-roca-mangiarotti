@@ -514,3 +514,8 @@ Pendiente de Agustín: ¿pesaje continuo en el hub? ¿corregir el 9 en el CTA gl
 - mu-plugin `roca-track-2.php` reemplaza a `roca-track.php`: whatsapp_click (AR), whatsapp_chile_click, phone_click, email_click, generate_lead.
 - Yoast título y meta de 25760; guía 26873 sin «transportes incluidos».
 - Respaldo y reversión: server `backups-roca/20261224-mejoras/` (REVERTIR.txt).
+
+## 2026-12-25 — Desborde de portada en celular y meta de granalla angular (OK de Agustín)
+- mu-plugin `roca-movil-fix2.php`: las flechas del carrusel de la portada sobresalían 15 px a 390 px.
+- Meta de 26714: «Entrega en AMBA o con tu transporte».
+- Respaldo y reversión: server `backups-roca/20261224-mejoras/` (REVERTIR.txt).
